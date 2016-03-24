@@ -16,6 +16,8 @@ The goal of this website is to elegantly display the accomplishments of competit
 
 ## Design
 
+![](http://yuml.me/46ae1784)
+
 ## Tools
 
 ###Backend
