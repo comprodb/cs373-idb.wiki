@@ -18,6 +18,17 @@ In all seriousness, competitive programming is a wonderful sport which
 
 ## Tools
 
+###Backend
+Our backend relies on a python process that handles requests using Flask, and interfaces with our PostgreSQL service through SQLAlchemy.  These two python applications are connected with Flask-SQLAlchemy which handles database sessions based on individual web connections.
+
+###Frontend
+
+###APIS
+We primarily used two APIs when aggregating data and media.  These were the Codeforces API, which allows one to pull data on users and problems through GET requests to various endpoints, and the Twitter API which allows one to embed Twitter search results in a Twitter timeline styled element.
+
+###Development
+To aid in development, we set up hot reloading, to allow any change in our front end to automatically reload in any connected browsers.
+
 ## Hosting
 
 ### Carina and Docker
