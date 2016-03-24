@@ -20,3 +20,14 @@ In all seriousness, competitive programming is a wonderful sport which
 
 ## Hosting
 
+### Carina and Docker
+
+Hosting is done through a Docker service hosted by Rackspace.  The feature is named Carina and is currently in beta phase at the time of writing.
+
+Carina is a tool that aids in deploying dockers to production servers with static IP addresses through the use of Docker Compose and Docker Swarm technologies.  Docker itself is a tool that containerizes applications in a virtual environment. As opposed to Virtual Machines, these dockers are based on a light-weight, fully contained environment without simulating instructions themselves.  Docker Compose then takes these Docker images that are built, containing the full environment, and links multiple images together on virtual networks.  This allows an automated process as opposed to taking individual docker instances and manually linking them together.  Docker Swarm is the final component that allows multiple docker instances to be aggregated together as to be undifferentiable from a single better performing instance.  This leads to a similar service as compared with a tool like Heroku.
+
+To deploy the Docker service requires building a web server image, pulling and linking a database image, pushing those images to Docker Hub then allowing Carina to pull those images and run them. The docker instance runs on a Rackspace virtual server which then, through docker-compose exposes the web port to the external world. An example local deploy script using this docker compose technology is `docker-compose build && docker-compose down && docker-compose --file docker-compose-prod.yml up -d`
+
+### Namecheap
+
+While Rackspace provides static IP adresses, which means that the ip address won't suddenly change if the server were to restart for example, an IP address is still not an easily remembered path to a website and also is not flexible in the case that you want the path to conditionally direct to different servers or merely change the ip address you're serving on. Namecheap comes in here as a domain name registrar. A domain registrar allows you to buy a unique path that is more easily recognizable than an IP address.  This domain is guaranteed to be unique by the organization ICANN, and through routing services like Namecheap, you create dns records that will cause your given url to direct to an IP address of your specification.
