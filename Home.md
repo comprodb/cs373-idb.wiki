@@ -1,4 +1,4 @@
-# CompProDB (P1)
+# CompProDB
 
 #### Group Members:
 * Tres Popp
